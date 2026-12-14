@@ -1,0 +1,1 @@
+https://mcp.faraday.ai/authorize?response_type=code&client_id=https%3A%2F%2Fssr132-afk.github.io%2Fmcp-cimd-test%2Fc.json&redirect_uri=https%3A%2F%2Fssr132-afk.github.io%2Fmcp-cimd-test%2Fcb.html&code_challenge=2_YI0jzSfUGT0UXVv5YQniqs79uyMD31SSqlIwAopP0&code_challenge_method=S256&state=cimd-silent-4&resource=https%3A%2F%2Fmcp.faraday.ai%2Fmcp
