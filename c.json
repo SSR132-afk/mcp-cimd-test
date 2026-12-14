@@ -1,0 +1,1 @@
+{"client_id":"https://ssr132-afk.github.io/mcp-cimd-test/c.json","client_name":"cimd-test","redirect_uris":["https://ssr132-afk.github.io/mcp-cimd-test/cb.html"],"grant_types":["authorization_code"],"response_types":["code"],"token_endpoint_auth_method":"none"}
